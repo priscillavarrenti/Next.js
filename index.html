@@ -20,14 +20,15 @@
         
         const domNode = document.getElementById('app');
 
-        function Header() {
+        function Header({title}) {
+            console.log(title); //{title: 'React'}
             return <h1>Develop. Preview. Ship.</h1>;
         }
 
         function HomePage() {
             return (
                 <div>
-                    <Header />
+                    <Header title="React" />
                 </div>
             );
         }
